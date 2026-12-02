@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: rsatu.com.storehouse7248.ConcurrencyTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.962 s <<< FAILURE! -- in rsatu.com.storehouse7248.ConcurrencyTest
+rsatu.com.storehouse7248.ConcurrencyTest.concurrentSellAndExpireCheckKeepInvariants -- Time elapsed: 1.320 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <100000> but was: <100155>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:152)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:147)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:558)
+	at rsatu.com.storehouse7248.ConcurrencyTest.concurrentSellAndExpireCheckKeepInvariants(ConcurrencyTest.java:151)
+
+rsatu.com.storehouse7248.ConcurrencyTest.concurrentSellsKeepInvariants -- Time elapsed: 0.037 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1000> but was: <1007>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:152)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:147)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:558)
+	at rsatu.com.storehouse7248.ConcurrencyTest.concurrentSellsKeepInvariants(ConcurrencyTest.java:68)
+

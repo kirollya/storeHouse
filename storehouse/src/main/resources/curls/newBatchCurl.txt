@@ -1,0 +1,3 @@
+curl.exe -X POST http://localhost:8765/batches \
+-H "Content-Type: application/json" \
+  -d "{\"productName\":\"Велосипед\",\"quantity\":5}"

@@ -1,0 +1,5 @@
+# Created at 2026-12-02T22:47:50.650
+Boot Manifest-JAR contains absolute paths in classpath 'G:\RSATU\Mag\Krista\storehouse\storehouse\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
