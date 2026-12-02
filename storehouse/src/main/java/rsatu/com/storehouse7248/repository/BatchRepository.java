@@ -39,7 +39,7 @@ public class BatchRepository {
     }
 
     //Safe
-    /*public Batch sell(Long id, int quantity) {
+    public Batch sell(Long id, int quantity) {
         Batch updated = batches.computeIfPresent(id, (key, batch) -> {
             Instant now = Instant.now();
             if (batch.getStatus() != BatchStatus.ACTIVE) {
@@ -57,10 +57,10 @@ public class BatchRepository {
             throw new NotFoundException("Batch " + id + " not found");
         }
         return updated;
-    }*/
+    }
 
     //Unsafe
-    public Batch sell(Long id, int quantity) {
+    /*public Batch sell(Long id, int quantity) {
         Batch batch = batches.get(id);
         if (batch == null) throw new NotFoundException("Batch " + id + " not found");
         if (batch.getStatus() != BatchStatus.ACTIVE) throw new ConflictException("Batch " + id + " is not active (" + batch.getStatus() + ")");
@@ -68,7 +68,7 @@ public class BatchRepository {
         Batch updated = batch.withSoldQuantity(quantity);
         batches.put(id, updated);          // <-- гонка: read-check-write не атомарны
         return updated;
-    }
+    }*/
 
     public Map<Long, Integer> expireOutdated(Instant now) {
         Map<Long, Integer> expiredQuantities = new LinkedHashMap<>();
